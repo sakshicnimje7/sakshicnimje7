@@ -85,18 +85,11 @@ I build the software behind warehouses: the scan that catches a wrong box, the a
 
 </details>
 
-## 🎮 Beat the scanner
+## 🐈 Live footage of me debugging
 
-A picker has one ticket and four boxes. Three of them are wrong. **Which one ships?**
+<img src="./debug-cat.svg" width="100%" alt="Looping cartoon: code types itself, a bug crawls in, a cat pounces on it and the build passes, then two new bugs appear.">
 
-<img src="./game.svg" width="100%" alt="Pick ticket: bin A1-07, material 48213, serial 7QK-9051, HU 30068. Box A: A1-07, 48231, 7QK-9051, 30068. Box B: A1-07, 48213, 7QK-9015, 30068. Box C: A1-07, 48213, 7QK-9051, 30068. Box D: A1-07, 48213, 7QK-9051, 30086.">
-
-<details><summary><b>🟥 Ship box A</b></summary><br>❌ <b>Wrong material.</b> The ticket says 48213, the box says 48231. A customer just got the wrong part. The cat is disappointed.<br><br></details>
-<details><summary><b>🟪 Ship box B</b></summary><br>❌ <b>Wrong serial number.</b> 9051 and 9015 look alike at the end of a long shift. Try again!<br><br></details>
-<details><summary><b>🟨 Ship box C</b></summary><br>✅ <b>Verified!</b> Bin, material, serial number and handling unit all match. You're hired. The cat approves. 🐈<br><br></details>
-<details><summary><b>🟩 Ship box D</b></summary><br>❌ <b>Wrong handling unit.</b> 30086 is not 30068. So close!<br><br></details>
-
-That took you a few seconds. My **Warehouse Scan Simulator** makes the same four checks in one scan.
+<p align="center"><sub>Fix one bug, get two free.</sub></p>
 
 ## 🛠️ What's in the toolbox
 
